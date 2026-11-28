@@ -102,7 +102,7 @@ npx next start -p 3000
 
 ## Feedback
 
-Found a bug or have an idea for another check? Open an issue or message me. [ashutoshkakrana6@gmail.com]
+Found a bug or have an idea for another check? Open an issue or message me. [ashutoshkakrana6@gmail.com / musakhan.io2609@gmail.com]
 
 ## Notes
 
